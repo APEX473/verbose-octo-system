@@ -1,0 +1,217 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Mistasuit</title>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="icon" type="image/x-icon" href="mistersuit logo without backound.png" >
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+      background: hsla(0, 0%, 100%, 0.823);
+    }
+
+    .topbar {
+      background: #000000;
+      color: #fff;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 20px;
+      flex-wrap: wrap;
+      font-size: 0.9rem;
+    }
+
+    .topbar p {
+      margin: 0;
+      line-height: 2;
+    }
+
+    .topbar a {
+      color: rgb(25, 0, 255);
+      text-decoration: none;
+      transition: color 0.2s ease, transform 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .topbar a:hover {
+      color: #f00;
+      transform: scale(1.05);
+    }
+
+    .topbar #pt1 {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .topbar #pt2 {
+      text-align: right;
+      min-width: 200px
+    }
+
+    .secondHeader {
+      background: linear-gradient(to right, #000000, #ff0101, #000);
+      color: #000000;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 16px 20px;
+      flex-wrap: wrap;
+    }
+
+    .logo img {
+      display: block;
+      height: 60px;
+      width: auto;
+    }
+
+    .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      margin: 0;
+      padding: 0;
+      flex-wrap: wrap;
+    }
+
+    .navbar a {
+      color: #fff;
+      text-decoration: none;
+      padding: 6px 14px;
+      transition: color 0.2s ease, transform 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .navbar a:hover {
+      color: #38bdf8;
+      transform: scale(1.05);
+    }
+
+    .nav-right {
+      margin-left: auto;
+    }
+
+    .linksToproducts{
+      display: flex;
+      justify-content: space-evenly;
+      flex-direction: row;
+      flex-wrap: wrap;
+      transition: transform 0.3s ease;
+      
+    }
+
+    .linksToproducts a img{
+      width: 200px;
+      height: 200px;
+      border: solid 3px red;
+      border-radius: 17px;
+      width: 100%;
+      transition: transform 0.5s ease;
+    }
+
+    .linksToproducts a :hover{
+      transform: scale(1.1);
+      transform: translateY(-5px);
+      box-shadow: 3px 5px #000000;
+    }
+
+    @media (max-width: 860px) {
+      .topbar,
+      .secondHeader,
+      .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .topbar #pt2,
+      .nav-right {
+        margin-left: 0;
+      }
+
+      .navbar ul {
+        gap: 12px;
+      }
+    }
+
+
+
+
+
+
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="topbar">
+      <div id="pt1">
+        <p>
+          <a href="https://www.google.com/maps/dir//188+Ikot+Ekpene+-+Uyo+Rd,+Uyo+520103,+Akwa+Ibom/@5.0419295,7.9042748,17z/data=!4m17!1m8!3m7!1s0x105d564fc61c2eab:0xccc35e03a904361d!2s188+Ikot+Ekpene+-+Uyo+Rd,+Uyo+520103,+Akwa+Ibom!3b1!8m2!3d5.0419295!4d7.9068497!16s%2Fg%2F11jv2_ggv0!4m7!1m0!1m5!1m1!1s0x105d564fc61c2eab:0xccc35e03a904361d!2m2!1d7.9068497!2d5.0419295?entry=ttu&g_ep=EgoyMDI2MDgwNS4xIKXMDSoASAFQAw%3D%3D" target="_blank">
+            <i class="fa-solid fa-location-dot"></i>
+            188 Ikot Ekpene Rd, Akwa Ibom State, Nigeria
+          </a>
+          | +234 803 339 0851
+        </p>
+      </div>
+
+      <div id="pt2">Free delivery on orders above ₦500,000</div>
+    </div>
+
+    <div class="secondHeader">
+      <div class="logo">
+        <img src="mistersuit logo without backound.png" alt="Mistasuit Logo">
+      </div>
+
+      <nav class="navbar">
+        <ul class="nav-left">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">Shop</a></li>
+          <li><a href="products.html">Suits</a></li>
+          <li><a href="contact.html">Shirts</a></li>
+          <li><a href="contact.html">Shoes</a></li>
+          <li><a href="contact.html">Accessories</a></li>
+          <li><a href="contact.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <ul class="nav-right">
+          <li><a href="#"><i class="fa-solid fa-magnifying-glass"></i></a></li>
+          <li><a href="#"><i class="fa-solid fa-cart-shopping"></i></a></li>
+          <li><a href="#"><i class="fa-solid fa-user"></i></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <img src="ChatGPT Image Aug 12, 2026, 09_58_04 PM.png" alt="Mistersuit Boutique" width="100%" height="500em">
+
+    <div class="linksToproducts">
+      <a href="sutis.html"><img src="ChatGPT Image Aug 12, 2026, 06_15_35 AM.png" alt="click for more info on the suits we have here" ></a>
+      <a href="ties.html"><img src="ChatGPT Image Aug 12, 2026, 09_52_27 PM.png" alt="click for more info on the TIES we have here" ></a>
+      <a href="belts.html"><img src="ChatGPT Image Aug 12, 2026, 10_13_39 PM.png" alt="click for more info on more accessories we have here" ></a>
+      <a href="trousers.html"><img src="ChatGPT Image Aug 12, 2026, 10_15_47 PM.png" alt="click for more info on the trousers we have here" ></a>
+    </div>
+
+  </main>
+</body>
+</html>
